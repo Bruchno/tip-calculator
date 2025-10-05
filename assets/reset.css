@@ -1,5 +1,5 @@
 html, body, div, 
-/* h1, h2, h3, h4, h5, h6, p, */
+h1, h2, h3, h4, h5, h6, p,
 a, 
 form, label, legend, section {
 margin: 0;
@@ -33,13 +33,13 @@ button {
 input {
     padding: 0;
       margin: 0;
-      border: none; /* Видаляє рамку */
-      font: inherit; /* Використовує шрифт з батьківського елемента */
-      color: inherit; /* Використовує колір з батьківського елемента */
+      border: none; 
+      font: inherit; 
+      color: inherit; 
       background-color: transparent; 
 }
 input[type="radio"] {
-  display: none; /* Скрываем стандартный радио-переключатель */
+  display: none;
 }
 input[type="number"] {
  -moz-appearance: textfield;
@@ -51,4 +51,10 @@ input[type="number"] {
 input[type="number"]::-webkit-outer-spin-button,
 input[type="number"]::-webkit-inner-spin-button {
  display: none;
+}
+fieldset {
+  border: none;     
+  padding: 0;        
+  margin: 0;         
+  outline: none;     
 }

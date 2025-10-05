@@ -16,7 +16,9 @@
 <body>
   <main class="main">
     <header class="main-head">
-      <img src="images/logo.svg" alt="logo">
+      <h1>
+        <img src="images/logo.svg" alt="logo">
+      </h1>
     </header>
     <section class="main-section">
       <form action="" class="main-form">
@@ -26,7 +28,8 @@
             <input type="number" name="bill" id="bill" required autofocus>
           </div>
           <div class="select">
-            <legend class="bill-label">Select Tip %</legend>
+            <fieldset>
+                          <legend class="bill-label">Select Tip %</legend>
             <div class="radio-group">
               <input type="radio" id="interest5" name="tip" value="5">
               <label for="interest5">5 %</label>
@@ -41,6 +44,7 @@
               <input type="radio" id="interest-custom" name="tip" disabled>
               <label for="interest-custom" id="lbl-custom">custom</label>
             </div>
+            </fieldset>
           </div>
           <div class="valid">
             <label for="persons" class="bill-label">Number of People</label>
