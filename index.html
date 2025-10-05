@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+  <link rel="stylesheet" href="assets/reset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@300;400;500;700&family=Manrope:wght@200..800&family=Montserrat:wght@100..900&family=Poppins:wght@300;600&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="main">
+    <header class="main-head">
+      <img src="images/logo.svg" alt="logo">
+    </header>
+    <section class="main-section">
+      <form action="" class="main-form">
+        <div class="inpput-div">
+          <label for="bill" class="bill-label">Bill</label>
+          <div class="input-wrap bill">
+            <input type="number" name="bill" id="bill" required autofocus>
+          </div>
+          <div class="select">
+            <legend class="bill-label">Select Tip %</legend>
+            <div class="radio-group">
+              <input type="radio" id="interest5" name="tip" value="5">
+              <label for="interest5">5 %</label>
+              <input type="radio" id="interest10" name="tip" value="10">
+              <label for="interest10">10 %</label>
+              <input type="radio" id="interest15" name="tip" value="15">
+              <label for="interest15">15 %</label>
+              <input type="radio" id="interest25" name="tip" value="25">
+              <label for="interest25">25 %</label>
+              <input type="radio" id="interest50" name="tip" value="50">
+              <label for="interest50">50 %</label>
+              <input type="radio" id="interest-custom" name="tip" disabled>
+              <label for="interest-custom" id="lbl-custom">custom</label>
+            </div>
+          </div>
+          <div class="valid">
+            <label for="persons" class="bill-label">Number of People</label>
+            <span class="be-zero">Can’t be zero</span>
+          </div>
+          
+          <div class="input-wrap persons">
+            <input type="number" name="persons" id="persons" required>
+          </div>
+        </div>          
+        <div class="output">
+          <div class="lbl-person">
+              <p>Tip Amount<br>
+                <span class="person">
+                  / person
+                </span>
+              </p>
+            </div>
+            <div class="output-block">
+              <span id="output-person" class="value-block">0.00</span>
+            </div>
+            <div class="lbl-total">
+              Total<br>
+              <span class="person">
+                / person
+              </span>
+            </div>
+            <div class="output-block">
+              <span id="output-total" class="value-block">0.00</span>
+            </div>
+            <div class="btn-rest">
+              <button type="button" id="btn-reset" class="btn_reset" disabled>Reset</button>
+            </div>
+          </div>
+      </form>   
+    </section>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/scripts.js"></script>
+</body>
+</html>

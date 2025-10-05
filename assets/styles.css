@@ -1,0 +1,198 @@
+
+:root {
+    --color-background: #C5E4E7;
+    --color-grey-50: #F3F9FA;
+    --color-grey-300: #9EBBBD;
+    --color-grey-400: #7F9D9F;
+    --color-grey-500: #5E7A7D;
+    --color-grey-550: #547878;
+    --color-grey-600: #3D6666;
+    --color-green-900: #00474B;
+    --color-green-800: #085C61;
+    --color-green-750: #0D686D;
+    --color-green-400: #26C2AE;
+    --color-green-200: #9FE8DF;
+    --color-orange: #E17052;
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --spacing-100: 0.5rem;
+}
+
+body {
+    background-color: var(--color-background);
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1rem;
+    font-variant-numeric: slashed-zero;      
+}
+.main {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.main-head {
+    margin: 3.2rem auto;
+}
+.main-section {
+  background-color: var(--color-white);
+  border-radius: 1rem 1rem 0 0;
+  padding: 2.125rem 1.5rem;
+  margin: 0;
+  box-sizing: border-box;
+}
+.bill-label {
+    color: var(--color-grey-500);
+    margin: 0.5rem 0;
+}
+.valid {
+    padding: 0.5rem 0;
+}
+.input-wrap {
+    position: relative; 
+    display: inline-block;
+    background-color: var(--color-grey-50);
+    padding: var(--spacing-100);
+    border-radius: var(--spacing-100);
+    width: 100%;
+}
+
+.input-wrap::before,
+.input-wrap::after {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-green-900);    
+  pointer-events: none; 
+}
+
+.bill::before {
+  content: url("../images/icon-dollar.svg");
+}
+
+.input-wrap::after {
+  content: "0";   
+  right: 0.5rem;
+  opacity: 0.35;
+}
+
+.input-wrap input {
+  padding-left: 1.5rem;
+  padding-right: 2rem;
+  width: 100%;
+  display: block;
+}
+
+.success-input {
+  border: 2px solid var(--color-green-400);
+}
+
+.err-input {
+  border: 2px solid var(--color-orange);
+}
+.be-zero {
+    color: var(--color-orange);
+    float: right;
+    display: none;
+}
+.radio-group {
+    display: grid;
+    grid-template-columns: repeat(3, 32%);
+    gap: 0.5rem;
+}
+.radio-group input[type="radio"] {
+  display: none; 
+}
+
+.radio-group label {
+  display: flex;
+  justify-content: center; 
+  padding: 0.625rem 1rem;
+  border-radius: 0.25rem;
+  background-color: var(--color-green-900);
+  font-size: 1.5rem;
+  cursor: pointer; 
+  color: var(--color-white);
+}
+#lbl-custom {
+    background-color: var(--color-grey-50);
+    color: var(--color-grey-550);
+    text-transform: capitalize;
+}
+.persons::before {
+    content: url("../images/icon-person.svg");
+}
+
+.radio-group input[type="radio"]:checked + label {
+  background-color: var(--color-green-200);
+  color: var(--color-black);
+}
+
+.output {
+    background-color: var(--color-green-900);
+    color: var(--color-white);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    margin-top: 0.75rem;
+}
+.output-block {
+    color: var(--color-green-400);
+    justify-self: end;
+    font-size: 2rem;
+}
+.value-block::before {
+    content: "$";
+}
+.btn-rest {
+    grid-column-start: 1;
+    grid-column-end: 3;    
+    margin: 0.5rem auto;
+    padding: 0.5rem;
+    width: 95%;
+}
+.btn_reset {
+    background-color: var(--color-green-750);
+    color: var(--color-green-800);
+    width: 100%;
+    border-radius: 0.3rem;
+    line-height: 2rem;
+    font-size: 1.25rem;
+}
+.person {
+    color: var(--color-grey-400);
+    font-size: 0.8125rem;
+}
+.reset {
+    background-color: var(--color-green-400);
+}
+.wait {
+    background-color: var(--color-green-200);
+}
+@media all and (min-width: 48rem) {
+    .main {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 100vh;
+    }
+    .main-section {
+        max-width: 38rem;
+        padding: 3rem 5rem;
+        box-sizing: border-box;
+        margin: 0 auto;
+        border-radius: 1rem;
+    }
+}
+@media all and (min-width: 62rem) {
+    .main-section {
+        max-width: 57.5rem;
+        padding: 2rem 2.5rem;
+    }
+    .main-form {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+    }
+}
